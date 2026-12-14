@@ -11,7 +11,7 @@ export const Hero: React.FC<HeroProps> = ({ onScrollToContact }) => {
     <section
       className="relative min-h-[min(90svh,580px)] lg:min-h-[min(90svh,660px)] pt-[96px] sm:pt-[136px] lg:pt-[144px] pb-16 sm:pb-20 lg:pb-24 text-center text-white flex flex-col justify-center items-center overflow-hidden"
       style={{
-        backgroundImage: `linear-gradient(rgba(10, 10, 10, 0.45), rgba(10, 10, 10, 0.65)), url('/assets/photos/hero-oahu.jpg')`,
+        backgroundImage: `linear-gradient(rgba(10, 10, 10, 0.45), rgba(10, 10, 10, 0.65)), url('/assets/photos/hero-oahu-tropical.jpg')`,
         backgroundPosition: 'center 40%',
         backgroundSize: 'cover',
         backgroundRepeat: 'no-repeat',
